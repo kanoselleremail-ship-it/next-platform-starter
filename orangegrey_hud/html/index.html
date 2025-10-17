@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>OrangeGrey HUD</title>
+    <link rel="preconnect" href="https://fonts.cdnfonts.com" />
+    <link href="https://fonts.cdnfonts.com/css/cold-warm" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="hud" class="hidden">
+      <div class="row top">
+        <div class="pill" id="stat_money">
+          <img src="images/money.svg" alt="money" />
+          <span class="value" id="money">0</span>
+        </div>
+        <div class="pill" id="stat_kills">
+          <img src="images/skull.svg" alt="kills" />
+          <span class="value" id="kills">0</span>
+        </div>
+        <div class="pill" id="stat_id">
+          <img src="images/id.svg" alt="id" />
+          <span class="value" id="serverId">0</span>
+        </div>
+      </div>
+
+      <div class="row bars">
+        <div class="bar health">
+          <div class="fill" id="healthFill"></div>
+          <div class="label"><span id="healthVal">100</span>%</div>
+        </div>
+        <div class="bar armor">
+          <div class="fill" id="armorFill"></div>
+          <div class="label"><span id="armorVal">0</span>%</div>
+        </div>
+        <div class="bar stamina">
+          <div class="fill" id="staminaFill"></div>
+          <div class="label"><span id="staminaVal">100</span>%</div>
+        </div>
+        <div class="bar oxygen">
+          <div class="fill" id="oxygenFill"></div>
+          <div class="label"><span id="oxygenVal">100</span>%</div>
+        </div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

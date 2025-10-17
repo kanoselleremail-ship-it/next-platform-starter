@@ -1,0 +1,30 @@
+:root{--orange:#ff7a00;--orange-2:#ff9b32;--grey-900:#0f1115;--grey-800:#161a20;--grey-700:#1b2129;--grey-600:#232a34;--grey-400:#394351;--text:#e7e8ea;--muted:#9aa4b2;--ok:#25d366;--danger:#ff4d4f}
+
+*{box-sizing:border-box}
+html,body{width:100%;height:100%;margin:0;padding:0;}
+body{font-family:'Cold Warm',sans-serif;background:transparent;overflow:hidden;color:var(--text)}
+
+.hidden{display:none}
+#hud{position:absolute;left:2vw;top:3vh;right:2vw}
+
+.row{display:flex;gap:14px;align-items:center}
+.row.top{justify-content:flex-start}
+
+.pill{display:flex;align-items:center;gap:10px;background:linear-gradient(180deg,var(--grey-700),var(--grey-800));
+  border:1px solid var(--grey-600);border-radius:10px;padding:10px 14px;box-shadow:inset 0 1px 0 rgba(255,255,255,.06), 0 6px 16px rgba(0,0,0,.28)}
+.pill img{width:18px;height:18px;filter:drop-shadow(0 0 6px rgba(255,122,0,.35))}
+.pill .value{font-weight:700;font-size:16px;letter-spacing:.5px}
+
+.row.bars{margin-top:14px;flex-wrap:wrap}
+.bar{position:relative;flex:1 1 22%;height:26px;background:var(--grey-800);border:1px solid var(--grey-600);
+  border-radius:8px;overflow:hidden;min-width:240px}
+.bar .fill{position:absolute;left:0;top:0;bottom:0;width:40%;background:linear-gradient(90deg,var(--orange),var(--orange-2));
+  box-shadow:0 0 18px rgba(255,122,0,.35) inset}
+.bar.health .fill{background:linear-gradient(90deg,#ff4d4f,var(--orange))}
+.bar.armor .fill{background:linear-gradient(90deg,#7f8c8d,#bdc3c7)}
+.bar.stamina .fill{background:linear-gradient(90deg,#f39c12,#f1c40f)}
+.bar.oxygen .fill{background:linear-gradient(90deg,#95a5a6,#ecf0f1)}
+.bar .label{position:absolute;right:10px;top:50%;transform:translateY(-50%);font-size:14px;color:var(--text);text-shadow:0 1px 0 rgba(0,0,0,.4)}
+
+/* position bottom-left for typical HUD */
+#hud{left:1.6vw;bottom:3.2vh;top:auto;width:46vw}
