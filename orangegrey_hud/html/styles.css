@@ -12,7 +12,12 @@ body{font-family:'Cold Warm',sans-serif;background:transparent;overflow:hidden;c
 
 .pill{display:flex;align-items:center;gap:10px;background:linear-gradient(180deg,var(--grey-700),var(--grey-800));
   border:1px solid var(--grey-600);border-radius:10px;padding:10px 14px;box-shadow:inset 0 1px 0 rgba(255,255,255,.06), 0 6px 16px rgba(0,0,0,.28)}
-.pill img{width:18px;height:18px;filter:drop-shadow(0 0 6px rgba(255,122,0,.35))}
+.pill .icon{width:18px;height:18px}
+.pill .icon-bg{fill:#1b2129;stroke:var(--orange)}
+.pill .icon-fg{fill:var(--orange)}
+.pill .icon-fg-2{fill:var(--orange-2)}
+.pill .icon-slot{fill:var(--grey-400)}
+.pill img{display:none}
 .pill .value{font-weight:700;font-size:16px;letter-spacing:.5px}
 
 .row.bars{margin-top:14px;flex-wrap:wrap}
